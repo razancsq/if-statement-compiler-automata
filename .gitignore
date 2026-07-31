@@ -1,0 +1,42 @@
+# build output
+target/
+build/
+dist/
+bin/
+out/
+antlr-out/
+
+# compiled classes
+*.class
+
+# packaged archives
+*.jar
+!lib/*.jar
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# IDE - Eclipse
+.project
+.classpath
+.settings/
+
+# IDE - NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# IDE - VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# local environment / secrets
+.env
+*.local.properties
